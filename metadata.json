@@ -1,0 +1,5 @@
+{
+  "name": "Gemini ChatGPT Clone",
+  "description": "A React application that replicates the UI and core functionality of OpenAI's ChatGPT, powered by the Google Gemini API. It features a responsive chat interface, streaming AI responses, and a dark/light mode toggle.",
+  "requestFramePermissions": []
+}
